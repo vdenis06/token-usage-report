@@ -1,0 +1,10 @@
+{
+  "name": "token-usage-report",
+  "version": "1.0.0",
+  "description": "Report local Claude token consumption (Claude Code CLI + Cowork logs) broken down by model, day, month and project. Reads local files only; produces an .xlsx or .csv report.",
+  "author": { "name": "vdenis06" },
+  "homepage": "https://github.com/vdenis06/token-usage-report",
+  "repository": "https://github.com/vdenis06/token-usage-report",
+  "license": "MIT",
+  "keywords": ["tokens", "usage", "analytics", "report", "cowork", "cli"]
+}

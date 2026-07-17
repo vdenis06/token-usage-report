@@ -1,0 +1,12 @@
+{
+  "name": "token-usage-report",
+  "owner": { "name": "vdenis06", "url": "https://github.com/vdenis06" },
+  "plugins": [
+    {
+      "name": "token-usage-report",
+      "source": "./",
+      "description": "Report local Claude token consumption by model, day, month and project.",
+      "version": "1.0.0"
+    }
+  ]
+}
