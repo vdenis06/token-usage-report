@@ -8,7 +8,9 @@ Rapporte ta consommation de tokens Claude **en local** — par **modèle**, **jo
 **mois** et **projet** — à partir des logs JSONL écrits sur le disque. Sans clé
 API, sans MCP, sans accès réseau.
 
-![version](https://img.shields.io/badge/version-1.0.0-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![python](https://img.shields.io/badge/python-3.9%2B-yellow)
+[![CI](https://github.com/vdenis06/token-usage-report/actions/workflows/ci.yml/badge.svg)](https://github.com/vdenis06/token-usage-report/actions/workflows/ci.yml) ![version](https://img.shields.io/badge/version-1.0.0-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![python](https://img.shields.io/badge/python-3.9%2B-yellow)
+
+![token-usage-report report preview](docs/screenshot.png)
 
 ---
 
